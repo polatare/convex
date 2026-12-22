@@ -1,0 +1,19 @@
+:root{--bg:#eef2f7;--card:#fff;--ink:#15233b;--line:#c5d0e0;--blue:#1d5fc4;--good:#16784a;--bad:#b3261e;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#101826;--card:#18233a;--ink:#e6edf8;--line:#34445f;--blue:#7fb0ff;--good:#5fd39a;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Cambria Math",serif}
+header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem 1rem;background:var(--card);border-bottom:3px double var(--blue)}
+h1{font-size:1.2rem;margin:0}
+#clock{font-size:1.3rem;font-variant-numeric:tabular-nums}
+main{max-width:46rem;margin:auto;padding:1rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1rem;margin:1rem 0}
+label{display:block;padding:.35rem .6rem;border:1px solid var(--line);border-radius:4px;margin:.4rem 0;cursor:pointer}
+label:has(:checked){border-color:var(--blue);border-width:2px}
+label.good{border-color:var(--good);color:var(--good);border-width:2px}
+label.bad{border-color:var(--bad);color:var(--bad);border-width:2px}
+textarea{width:100%;min-height:9rem;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:.5rem}
+button{font:inherit;padding:.6rem 1.2rem;margin:.3rem .3rem .3rem 0;border:2px solid var(--blue);background:var(--blue);color:var(--card);border-radius:4px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+table{width:100%;border-collapse:collapse}
+td{border-bottom:1px solid var(--line);padding:.3rem}
+.weak{color:var(--bad);font-weight:bold}
